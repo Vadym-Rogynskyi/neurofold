@@ -1,2 +1,1 @@
-# neurofold
-Neurofold — Interactive 3D protein-folding and neural pathway prediction explorer.
+# Neurofold\n\nInteractive 3D protein-folding and neural pathway prediction explorer.\n\n**Tech:** Three.js · Generative folding · Bloom\n\nVadym Rogynskyi · 2026
